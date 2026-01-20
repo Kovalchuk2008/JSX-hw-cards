@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countries</title>
+</head>
+
+<body>
+    <div id="photo"></div>
+
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <script type="text/babel">
+
+
+        const country1 = {
+            image: '/USA.png',
+            info: 'Сполучені Штати Америки -країна можливостей, різноманіття культур та великих міст'
+        };
+
+        const country2 = {
+            image: '/Canada.png',
+            info: 'Канада - держава з неймовірною природою, толерантністю та високою якістю життя'
+        };
+
+        const country3 = {
+            image: '/Australia.png',
+            info: 'Австралія - континент з унікальною природою, океанами та сучасними містами'
+        };
+
+        const bodyStyle = {
+            display: 'flex',
+            justifyContent: 'center'
+        };
+
+        const mainStyle = {
+            color: 'white',
+            backgroundColor: '#483D8B',
+            padding: '20px',
+            width: '900px',
+            textAlign: 'center',
+            borderRadius: '10px'
+        };
+
+        const cardsWrapper = {
+            display: 'flex',
+            justifyContent: 'space-between',
+            gap: '20px'
+        };
+
+        const cardStyle = {
+            padding: '20px',
+            width: '250px',
+            height: '300px',
+            backgroundColor: '#6A5ACD',
+            borderRadius: '10px'
+        };
+
+        const imgStyle = {
+            width: '250px',
+            height: '200px',
+            margin: '8px',
+            borderRadius: '10px'
+        };
+
+        const root = ReactDOM.createRoot(document.getElementById('photo'));
+
+        root.render(
+            <div style={bodyStyle}>
+                <div style={mainStyle}>
+
+                    <div style={cardsWrapper}>
+                        <div style={cardStyle}>
+                            <img src={country1.image} style={imgStyle} />
+                            <p>{country1.info}</p>
+                        </div>
+
+                        <div style={cardStyle}>
+                            <img src={country2.image} style={imgStyle} />
+                            <p>{country2.info}</p>
+                        </div>
+
+                        <div style={cardStyle}>
+                            <img src={country3.image} style={imgStyle} />
+                            <p>{country3.info}</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        );
+
+    </script>
+</body>
+
+</html>
